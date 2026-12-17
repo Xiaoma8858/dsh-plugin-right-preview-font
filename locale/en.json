@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "Right preview font size",
+    "description": "Adds one shared font-size stepper (- / Auto / +, 10–28 px, saved per browser) to the right-sidebar file preview header. A manual size controls all text-based previews in the right pane together — plain text, logs, code, JSON, Markdown, and QML — without changing the chat, other code blocks, or DSH's global font settings. Auto follows DSH's own typography. Images, PDF, HTML, Office, and spreadsheets keep their own rendering/zoom."
+  }
+}

@@ -1,0 +1,3 @@
+- insert:
+    - id: right-preview-font
+      name: '@local/dsh-right-preview-font'
